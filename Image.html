@@ -1,0 +1,241 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AI-Led Image Creation Guide</title>
+  <style>
+    :root{
+      --bg:#0b0f17;
+      --card:#111827;
+      --muted:#9aa4b2;
+      --text:#e5eefc;
+      --accent1:#00e5ff;
+      --accent2:#b347ff;
+      --border:#1f2937;
+      --shadow: 0 10px 30px rgba(0,0,0,.35);
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji";
+      background:
+        radial-gradient(1200px 800px at 10% -10%, rgba(0,229,255,.10), transparent 60%),
+        radial-gradient(1000px 600px at 110% 10%, rgba(179,71,255,.08), transparent 60%),
+        linear-gradient(180deg, #0a0d14 0%, #0b0f17 100%);
+      color:var(--text);
+      line-height:1.6;
+      letter-spacing:.2px;
+    }
+    a{color:inherit;text-decoration:none}
+    .wrap{display:grid;grid-template-columns: 300px 1fr; gap:28px; max-width:1200px; margin:0 auto; padding:24px;}
+    @media (max-width: 980px){.wrap{grid-template-columns:1fr}}
+    /* Sidebar */
+    .nav{
+      position:sticky; top:16px;
+      align-self:start;
+      background:rgba(17,24,39,.7);
+      border:1px solid var(--border);
+      border-radius:16px;
+      backdrop-filter: blur(8px);
+      box-shadow: var(--shadow);
+      overflow:hidden;
+    }
+    .nav h2{
+      margin:0; padding:18px 18px 8px 18px;
+      font-size:16px; font-weight:700; color:#cfe7ff; opacity:.9;
+    }
+    .nav ol{margin:0; padding:0 8px 12px 28px}
+    .nav li{margin:6px 0}
+    .nav a:hover{color:var(--accent1)}
+    /* Main */
+    .content{padding-bottom:80px}
+    section{
+      background:rgba(17,24,39,.72);
+      border:1px solid var(--border);
+      border-radius:18px;
+      padding:24px;
+      margin-bottom:22px;
+      box-shadow: var(--shadow);
+    }
+    h1{
+      font-size:28px; font-weight:800; margin:8px 0 18px;
+      letter-spacing:.3px;
+      background: linear-gradient(90deg, var(--accent1), var(--accent2));
+      -webkit-background-clip:text; background-clip:text; color:transparent;
+    }
+    h3{margin:0 0 10px; font-size:18px; color:#d7e8ff}
+    .kicker{font-size:13px; text-transform:uppercase; letter-spacing:.16em; color:var(--muted)}
+    .pill{
+      display:inline-block; padding:.25rem .6rem; border:1px solid var(--border);
+      border-radius:999px; font-size:12px; color:#c6d4e6; margin:.15rem .25rem .15rem 0;
+      background: rgba(255,255,255,.02);
+    }
+    ul,ol{margin:.4rem 0 .6rem 1.2rem}
+    code, pre{
+      background: #0a1220; border:1px solid #152338; color:#d7f5ff;
+      border-radius:12px; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+    }
+    code{padding:.12rem .35rem}
+    pre{padding:14px 16px; overflow:auto}
+    .grid{display:grid; grid-template-columns:repeat(2,1fr); gap:14px}
+    @media (max-width: 820px){.grid{grid-template-columns:1fr}}
+    .badge{font-size:12px; color:#9ad9ff}
+    .divider{height:1px; background:linear-gradient(90deg, transparent, #172033 25%, #172033 75%, transparent); margin:14px 0}
+    .note{font-size:13px; color:var(--muted)}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="nav">
+      <h2>Sections</h2>
+      <ol>
+        <li><a href="#s1">1) Concept first: make AI the protagonist</a></li>
+        <li><a href="#s2">2) Visual language of “futuristic + technological”</a></li>
+        <li><a href="#s3">3) Composition for impact</a></li>
+        <li><a href="#s4">4) Light & color that “reads” as advanced</a></li>
+        <li><a href="#s5">5) Topic mapping (adapt any subject to the AI lens)</a></li>
+        <li><a href="#s6">6) Prompt builder (copy/paste + fill blanks)</a></li>
+        <li><a href="#s7">7) Craft techniques (generator-agnostic + paintover friendly)</a></li>
+        <li><a href="#s8">8) Quality checklist (before you ship)</a></li>
+        <li><a href="#s9">9) Iteration workflow (fast loop)</a></li>
+        <li><a href="#s10">10) Ethics, inclusion, and accessibility</a></li>
+        <li><a href="#s11">11) Delivery specs</a></li>
+        <li><a href="#ex">Ready-to-use prompt examples</a></li>
+      </ol>
+    </nav>
+
+    <main class="content">
+      <header>
+        <h1>AI-Led Image Creation Guide</h1>
+        <div class="kicker">Futuristic • Innovative • Imaginative</div>
+      </header>
+
+      <section id="s1">
+        <h3>1) Concept first: make AI the protagonist</h3>
+        <p><strong>Core premise:</strong> “AI as leader + creative force” (not background décor).</p>
+        <p><strong>Narrative verbs:</strong> guiding, orchestrating, composing, diagnosing, forecasting, illuminating.</p>
+        <p><strong>Metaphor bank (pick 1–2):</strong> neural constellations • circuit cathedrals • holographic blueprints • data rivers • luminous lattices • point-cloud sculptures • fractal blossoms • algorithmic tapestries.</p>
+      </section>
+
+      <section id="s2">
+        <h3>2) Visual language of “futuristic + technological”</h3>
+        <p><strong>Shapes:</strong> hex/grids, Voronoi cells, isometric meshes, concentric waves, spirals, Möbius curves.</p>
+        <p><strong>Motifs:</strong> abstract neural networks, PCB traces, fiber-optic strands, particle swarms, HUD overlays.</p>
+        <p><strong>Materials:</strong> glass, chrome, matte ceramic, carbon fiber, translucent gels, emissive “neon” surfaces.</p>
+        <p><strong>Typography (if any):</strong> geometric sans; micro-labels like “α-node, β-layer”; keep legibility high.</p>
+      </section>
+
+      <section id="s3">
+        <h3>3) Composition for impact</h3>
+        <p><strong>Hierarchy:</strong> clear focal subject (AI/agent/construct) → secondary topic symbols → ambient tech field.</p>
+        <p><strong>Framing:</strong> rule of thirds or strong symmetry; use leading lines (circuits/paths) toward the subject.</p>
+        <p><strong>Depth:</strong> foreground micro-elements (particles), mid subject, atmospheric background; scale cues (tiny humans vs vast network).</p>
+        <p><strong>Negative space:</strong> leave breathing room for glow/bloom so the image doesn’t turn to noise.</p>
+      </section>
+
+      <section id="s4">
+        <h3>4) Light & color that “reads” as advanced</h3>
+        <p><strong>Lighting:</strong> rim lights on edges; soft key + gentle fill; volumetric beams through particulate fog.</p>
+        <p><strong>Accents:</strong> 1–2 emissive colors (cyan/teal, magenta, electric violet) over a restrained base (charcoal, deep navy, graphite).</p>
+        <p><strong>Contrast:</strong> dark background + luminous lines; avoid oversaturating everything.</p>
+        <p><strong>Energy:</strong> subtle motion cues—curved data flows, gradient trails, bokeh particles.</p>
+      </section>
+
+      <section id="s5">
+        <h3>5) Topic mapping (adapt any subject to the AI lens)</h3>
+        <div class="grid">
+          <div>
+            <p><strong>Education:</strong> holographic books → pages morph into neural lattices; teacher silhouette guided by HUD.</p>
+            <p><strong>Healthcare:</strong> transparent body slice → neon DNA spiral + networked diagnostics nodes.</p>
+            <p><strong>Finance:</strong> city skyline → glowing graph veins; coins/bills abstracted into data ribbons.</p>
+            <p><strong>Environment:</strong> leaf macro → micro-circuits as veins; aurora-like data streams healing a landscape.</p>
+          </div>
+          <div>
+            <p><strong>Law & Governance:</strong> blindfold/scale → balanced, symmetric data lattice; clean, authoritative lighting.</p>
+            <p><strong>Music/Arts:</strong> instruments extrude into waveform meshes; conductor made of particles.</p>
+            <p><strong>Sports:</strong> athlete trail becomes vector field; “predictive arcs” and motion graphs.</p>
+            <p><strong>Agriculture:</strong> field furrows align to circuit traces; drones as luminous glyphs above crops.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="s6">
+        <h3>6) Prompt builder (copy/paste + fill blanks)</h3>
+        <p><strong>Use this once, then tweak:</strong></p>
+        <p><strong>Base prompt</strong></p>
+        <pre>Create a visually striking image of [TOPIC] through the lens of artificial intelligence as the leading, creative force. Futuristic, innovative, imaginative. Central subject: [AI SUBJECT/PROTAGONIST]. Integrate [2–3 TECH MOTIFS: neural lattice, holographic HUD, particle swarms, circuit grids]. Composition with [framing: symmetry / rule of thirds], strong focal hierarchy, and depth (foreground particles, mid subject, atmospheric background). Lighting: soft key, rim highlights, volumetric beams. Color: dark base with [ACCENT 1] and [ACCENT 2] emissive accents. Convey [emotions: awe, clarity, optimism]. Ultra-clean, high detail, cinematic.</pre>
+        <p><strong>Constraints / negative prompt (optional)</strong></p>
+        <p>Avoid clutter, random text, extra limbs, warped anatomy, brand logos, and kitbash mess. No dystopian mood; keep inspiring and human-centric.</p>
+        <p><strong>Model specifics (adapt syntax as needed)</strong></p>
+        <p>Aspect ratio: wide 16:9 for cinematic; 4:5/1:1 for social; poster 3:4.</p>
+        <p>Detail & stylization: increase “style/creativity” if results are too literal; decrease if chaotic.</p>
+        <p>Seed: set for reproducibility when iterating.</p>
+      </section>
+
+      <section id="s7">
+        <h3>7) Craft techniques (generator-agnostic + paintover friendly)</h3>
+        <p><strong>Layering:</strong> generate background tech field → subject layer → UI/HUD → glow pass → subtle grain.</p>
+        <p><strong>Glow discipline:</strong> paint emissive lines first, then add restrained bloom; don’t bloom text/UI to unreadability.</p>
+        <p><strong>Atmosphere:</strong> tiny particle sprites + low-opacity fog give depth without blur.</p>
+        <p><strong>Edge clarity:</strong> keep the subject’s silhouette crisp against glows; soft edges only in the far background.</p>
+        <p><strong>Micro-detail:</strong> add selective micro-patterns (chip pads, node labels) where the eye rests; keep periphery simpler.</p>
+      </section>
+
+      <section id="s8">
+        <h3>8) Quality checklist (before you ship)</h3>
+        <p><strong>Concept clarity:</strong> Can a viewer say “AI is leading [topic]” in 5 seconds?</p>
+        <p><strong>Focal hierarchy:</strong> Is there one clear hero? Are secondary elements supportive?</p>
+        <p><strong>Readability:</strong> HUD/UI is legible; no noisy overlaps; text (if any) is minimal and crisp.</p>
+        <p><strong>Color balance:</strong> ≤2 strong accent hues; the rest is neutral/dark.</p>
+        <p><strong>Cohesion:</strong> Motifs belong together (circuits + networks + data flows), not random mashups.</p>
+        <p><strong>Inspiration, not dystopia:</strong> Lighting feels hopeful; expressions not grim.</p>
+        <p><strong>Technical:</strong> No weird artifacts, double hands, broken geometry, or gibberish text.</p>
+      </section>
+
+      <section id="s9">
+        <h3>9) Iteration workflow (fast loop)</h3>
+        <p><strong>Thumbnail prompts</strong> (3–6 quick generations with different compositions).</p>
+        <p><strong>Select 1–2</strong> winners; refine 1 variable at a time (lighting → color → density).</p>
+        <p><strong>Upscale and detail pass</strong> (add selective micro-features).</p>
+        <p><strong>Composite/paintover in editor for polish</strong> (glow, grain, chromatic aberration—subtle).</p>
+        <p><strong>Export & QA with the checklist;</strong> A/B compare versions.</p>
+      </section>
+
+      <section id="s10">
+        <h3>10) Ethics, inclusion, and accessibility</h3>
+        <p><strong>People:</strong> diverse representation; avoid stereotypes; respectful attire and contexts.</p>
+        <p><strong>Privacy/IP:</strong> no brand marks or identifiable private data in HUDs.</p>
+        <p><strong>Alt text:</strong> write a one-sentence alt description for accessibility.</p>
+        <p><strong>Content tone:</strong> “transformative, optimistic, human-centric” > “omnipotent surveillance.”</p>
+      </section>
+
+      <section id="s11">
+        <h3>11) Delivery specs</h3>
+        <p><strong>Web:</strong> 2560–3840 px longest side, sRGB, 85–90% JPEG quality or PNG if needed.</p>
+        <p><strong>Print:</strong> 300 DPI at final size; export 16-bit TIFF/PNG; keep layered source file.</p>
+        <p><strong>Color:</strong> sRGB for screens; convert carefully for print profiles; soft-proof if possible.</p>
+        <p><strong>Versioning:</strong> name files with topic, date, seed/variant; keep your prompt in metadata/notes.</p>
+      </section>
+
+      <section id="ex">
+        <h3>Ready-to-use prompt examples</h3>
+        <div class="divider"></div>
+        <p><strong>A) Education</strong></p>
+        <p>AI guiding education as a creative force: a teacher-like AI silhouette composed of luminous neural lattice, holographic books unfolding into circuit pages, students lit by soft volumetric beams. Symmetric composition, strong focal hierarchy. Dark graphite background, emissive teal + magenta accents. Clean HUD icons near the books. Awe-inspiring, optimistic, meticulously detailed.</p>
+        <div class="divider"></div>
+        <p><strong>B) Healthcare</strong></p>
+        <p>AI-assisted diagnosis: transparent anatomical bust with neon DNA helix and network nodes mapping to organs, AI halo as orchestrating hub. Rule-of-thirds framing, rim lighting, fog for depth. Graphite base with cyan + violet glows. Precise, elegant, reassuring.</p>
+        <div class="divider"></div>
+        <p><strong>C) Environment</strong></p>
+        <p>AI restoring ecosystems: leaf macro whose veins become micro-circuits, data streams flowing like aurora above forests. Wide 16:9, leading lines to a central AI glyph. Deep navy base, emerald + teal emissive. Serene, hopeful, ultra-clean.</p>
+      </section>
+
+      <p class="note"> </p>
+    </main>
+  </div>
+</body>
+</html>
+```
